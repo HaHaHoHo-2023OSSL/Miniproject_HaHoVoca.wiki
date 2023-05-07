@@ -15,7 +15,7 @@ This is Team HAHAHOHO Wiki. <br>
 ###  3) User's guide <br>
 <br>
 
-## 2. collaboration <br>
+## 2. Collaboration <br>
 
 ###  1) Introduction of team members <br>
 <br>
