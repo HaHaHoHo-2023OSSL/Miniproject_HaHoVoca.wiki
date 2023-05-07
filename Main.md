@@ -1,7 +1,7 @@
 HAHO WIKI
 ---
-안녕하세요! <br>
-Team HAHAHOHO Wiki입니다. <br>
+Hello! <br>
+This is Team HAHAHOHO Wiki. <br>
 <br>
 
 ## 1. Project Introduce <br>
