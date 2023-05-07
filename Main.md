@@ -12,7 +12,7 @@ This is Team HAHAHOHO Wiki. <br>
 ###  2) Project Functional Description <br>
 <br>
 
-###  3) <br>
+###  3) User's guide <br>
 <br>
 
 ## 2. collaboration <br>
