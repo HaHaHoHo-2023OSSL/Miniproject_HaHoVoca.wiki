@@ -17,7 +17,7 @@ This is Team HAHAHOHO Wiki. <br>
 
 ## 2. Collaboration <br>
 
-###  1) Introduction of team members <br>
+###  1) [Introduction of team members](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki/) <br>
 <br>
 
 ###  2) development log <br>
