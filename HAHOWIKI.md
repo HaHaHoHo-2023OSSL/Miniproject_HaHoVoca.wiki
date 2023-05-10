@@ -1,0 +1,23 @@
+HAHO WIKI
+---
+Hello! <br>
+This is Team HAHAHOHO Wiki. <br>
+<br>
+
+## 1. Project Introduce <br>
+
+###  a. Project Explantion <br>
+<br>
+
+###  b. Project Functional Description <br>
+<br>
+
+###  c. User's guide <br>
+<br>
+
+## 2. Collaboration <br>
+
+###  a. [Introduction of team members](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki/a.-Introduction-of-team-members) <br>
+<br>
+
+###  b. [development log](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki/development-log) <br>
