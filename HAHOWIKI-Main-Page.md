@@ -20,4 +20,4 @@ This is Team HAHAHOHO Wiki. <br>
 ###  a. [Introduction of team members](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki/a.-Introduction-of-team-members) <br>
 <br>
 
-###  b. development log <br>
+###  b. [development log](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki/development-log) <br>
