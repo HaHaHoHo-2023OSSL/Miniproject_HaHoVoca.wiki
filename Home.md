@@ -6,7 +6,7 @@ This is Team HAHAHOHO Wiki. <br>
 
 ## 1. Project Introduce <br>
 
-###  a. Project Explanation <br>
+###  a. [Project Explanation](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki/Project-Explanation) <br>
 <br>
 
 ###  b. Project Functional Description <br>
