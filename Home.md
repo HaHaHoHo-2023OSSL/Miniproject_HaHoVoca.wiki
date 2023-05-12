@@ -6,7 +6,7 @@ This is Team HAHAHOHO Wiki. <br>
 
 ## 1. Project Introduce <br>
 
-###  a. Project Explantion <br>
+###  a. Project Explanation <br>
 <br>
 
 ###  b. Project Functional Description <br>
