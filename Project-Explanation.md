@@ -9,3 +9,5 @@
 
 ### 3. 랭크 시스템을 통해 공부가 아닌 게임처럼 재미를 느끼며 영단어를 암기할 수 있습니다.<br>
 <br>
+<br>
+[돌아가기](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki)
