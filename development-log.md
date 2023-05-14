@@ -30,6 +30,8 @@
 <br>
 5/14 (일요일)<br>
  : 함수에 맞도록 메인 함수 변경 <br>
+ : 퀴즈 함수 내 오류 해결
 <br>
 <br>
+
 [돌아가기](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki)
