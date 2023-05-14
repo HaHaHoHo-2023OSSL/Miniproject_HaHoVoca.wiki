@@ -10,3 +10,7 @@
  : 충분히 암기가 끝난 영어 단어를 제거합니다.<br>
 5. 퀴즈 기능<br>
  : 확실히 암기하였는지 리스트에 추가한 영어 단어를 퀴즈로 내봅니다.
+<br>
+<br>
+
+[돌아가기](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki/home)
