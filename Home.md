@@ -10,7 +10,7 @@ This is Team HAHAHOHO Wiki. <br>
 ###  a. [Project Explanation](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki/Project-Explanation) <br>
 <br>
 
-###  b. Project Functional Description <br>
+###  b. [Project Functional Description](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki/Project-Functional-Description) <br>
 <br>
 
 ###  c. User's guide <br>
