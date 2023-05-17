@@ -52,5 +52,7 @@
  : 로그인 함수에서 temp 변수 할당 오류 해결<br>
  : 계정용 파일저장/조회 기능 구현<br>
 <br>
- 
+5/18 (목요일)<br>
+ : 각자의 코드를 하나로 병합, 실행 테스트
+
 [돌아가기](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki)
