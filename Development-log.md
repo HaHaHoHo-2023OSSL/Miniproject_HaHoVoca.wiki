@@ -53,7 +53,8 @@
  : 메뉴선택 1,2 인터페이스 디자인<br>
 <br>
 **5/18 (목요일)**    
- : 각자의 코드를 하나로 병합, 실행 테스트<br>    
+ : 각자의 코드를 하나로 병합, 실행 테스트<br>
+ : 경고문구 원인 파악, 해결<br>
 <br>
 
 [돌아가기](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki)
