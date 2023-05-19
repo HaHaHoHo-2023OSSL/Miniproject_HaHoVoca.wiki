@@ -58,6 +58,7 @@
 <br>
 **5/19 (금요일)**  
  : 전반적인 UI 수정
+ : 오늘의 단어, 랭크 함수 구현
 <br>
 
 [돌아가기](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki)
