@@ -60,5 +60,8 @@
  : 전반적인 UI 수정<br>
  : 오늘의 단어, 랭크 함수 구현
 <br>
+**5/20 (토요일)**  
+ : README file 추가된 기능 정보 수정<br>
+<br>
 
 [돌아가기](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki)
