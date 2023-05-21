@@ -7,7 +7,7 @@
 <br>
 
 ## HOHO "이호연" <br>
-**일찍 일어나는 벌레가 일찍 잡아먹힌다.** <br>
+**But God shows his love for us in that while we were stil sinners, Christ died for us. (Romans 5:8)** <br>
 **HGU 20**<br>
 <img src="https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/assets/130718216/4237bc54-c7d9-4dcf-b588-10128b0aa9d1" width = "510"><br>
 <br>
