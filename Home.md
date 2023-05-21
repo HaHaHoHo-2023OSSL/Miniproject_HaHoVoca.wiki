@@ -13,9 +13,6 @@ This is Team HAHAHOHO Wiki. <br>
 ###  b. [Project Functional Description](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki/Project-Functional-Description) <br>
 <br>
 
-###  c. User's guide <br>
-<br>
-
 ## 2. Collaboration <br>
 
 ###  a. [Introduction of team members](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki/a.-Introduction-of-team-members) <br>
