@@ -65,7 +65,9 @@
  : README file 추가된 기능 정보 수정<br>
 <br>
 **5/21 (일요일)**  
- : <br>
+ : 프로젝트 파일 최종 완성<br>
+ : screenshot 파일 제작<br>
+ : WIKI 및 README file 최종 완성<br>
 <br>
 
 [돌아가기](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki)
