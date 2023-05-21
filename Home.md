@@ -5,17 +5,17 @@ Hello! <br>
 This is Team HAHAHOHO Wiki. <br>
 <br>
 
-## 1. Project Introduce <br>
+## ⭐️ Project Introduction <br>
 
-###  a. [Project Explanation](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki/Project-Explanation) <br>
+###  💡 [Project Explanation](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki/Project-Explanation) <br>
 <br>
 
-###  b. [Project Functional Description](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki/Project-Functional-Description) <br>
+###  💡 [Project Functional Description](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki/Project-Functional-Description) <br>
 <br>
 
-## 2. Collaboration <br>
+## 👊 Collaboration <br>
 
-###  a. [Introduction of team members](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki/a.-Introduction-of-team-members) <br>
+###  👍 [Introduction of team members](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki/a.-Introduction-of-team-members) <br>
 <br>
 
-###  b. [Development log](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki/development-log) <br>
+###  👍 [Development log](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki/development-log) <br>
