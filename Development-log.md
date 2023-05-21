@@ -64,5 +64,8 @@
 **5/20 (토요일)**  
  : README file 추가된 기능 정보 수정<br>
 <br>
+**5/21 (일요일)**  
+ : <br>
+<br>
 
 [돌아가기](https://github.com/HaHaHoHo-2023OSSL/Miniproject_HaHoVoca/wiki)
