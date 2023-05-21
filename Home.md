@@ -1,5 +1,5 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=auto&height=300&section=header&text=HAHO%20WIKI&fontSize=90&animation=fadeIn)<br>
-HAHO WIKI
+📚 HAHO WIKI
 ---
 Hello! <br>
 This is Team HAHAHOHO Wiki. <br>
