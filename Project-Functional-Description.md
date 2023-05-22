@@ -1,3 +1,51 @@
+## 프로젝트 구조체<br>
+
+```c
+typedef struct{
+    char word[30];
+    char meaning[30];
+} Voca;
+
+typedef struct{
+    int id;
+    int index;
+    int score;
+    char *filename;
+    Voca *voca[50];
+} User;
+```
+<br>
+
+## 프로젝트 함수 목록<br>
+
+```c
+int addWord(Voca *v);
+void readWord(Voca v);
+void listWord(Voca *v[], int index);
+int updateWord(Voca *v);
+int deleteWord(Voca *v);
+
+int selectMenu_1();
+int selectMenu_2();
+int selectDataNo(Voca *v[], int index);
+void searchName(Voca *v[], int index);
+
+int quiz1 (Voca *v[], int index, User *temp);
+int quiz2 (Voca *v[], int index, User *temp);
+int quiz3(User *temp);
+int quiz4(User *temp);
+void todayWord();
+void rank(User *temp);
+
+int signUp(User *u[], int user_index);
+int logIn(User *u[], int user_index, User **temp);
+void saveData(Voca *v[], int index, User *temp);
+int loadData(Voca *v[], User *temp);
+int loadUserData(User *u[]);
+```
+
+<br>
+
 ## 프로젝트 기능 설명<br>
 
 ### 0-1. 로그인 메뉴 화면<br>
